@@ -27,7 +27,7 @@ Il gestionale controlla da solo se c'è una versione nuova, la scarica mentre la
 - Si può spegnere, o aggiornare subito, da Impostazioni › Aggiornamenti.
 - Per controllare gli aggiornamenti il programma scarica un file da questa pagina. Non manda i tuoi dati.
 - Si installa solo quello che è firmato da chi fa il programma.
-- **Dalla versione 2.72 o da una precedente** gli aggiornamenti non sono automatici: scarica l'ultima versione e aprila una volta sopra quella che hai. I dati restano al loro posto.
+- **Da una versione prima della 2.76** gli aggiornamenti non sono automatici: scarica l'ultima versione e aprila una volta sopra quella che hai. I dati restano al loro posto.
 
 ## I tuoi dati
 
