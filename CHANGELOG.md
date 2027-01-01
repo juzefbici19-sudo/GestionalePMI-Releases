@@ -2,6 +2,14 @@
 
 Le versioni del Gestionale PMI, dalla più recente.
 
+## 2.79
+
+- **L'indirizzo si scrive a campi.** Con il CAP si compilano comune e provincia; scrivendo il comune arrivano i suggerimenti e il CAP. Un indirizzo nuovo parte dal comune della tua ditta. Funziona senza Internet.
+- **I cataloghi si possono scrivere a mano.** Serie, tipologie, distinta di taglio e accessori: per le persiane e per i cataloghi che il programma non legge da solo. Le righe si possono incollare da Excel.
+- **Tagli diversi dalle due parti**, per esempio 45° e 90°, con le lavorazioni: si vedono nella lista di taglio.
+- **«+ Persiane» calcola la persiana** se nei cataloghi c'è la sua distinta. La lista di taglio elenca anche i profili da misurare sul pezzo.
+- **La copia fuori dal PC propone OneDrive solo se è davvero collegato.** Se hai tolto OneDrive, la sua cartella resta sul disco ma non va più su Internet: ora il gestionale te lo dice.
+
 ## 2.76
 
 - **Si aggiorna da solo.** Il gestionale scarica la versione nuova mentre lavori e la installa quando lo riapri. Si governa da Impostazioni › Aggiornamenti.
