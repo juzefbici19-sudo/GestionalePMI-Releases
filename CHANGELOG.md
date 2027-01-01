@@ -1,6 +1,6 @@
 # Novità
 
-Le versioni del Gestionale PMI, dalla più recente.
+Dopo la 2.79 le novità si leggono nella [pagina di ogni versione](../../releases). Qui restano quelle di prima.
 
 ## 2.79
 
