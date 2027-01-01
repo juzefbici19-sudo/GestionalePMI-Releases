@@ -1,0 +1,54 @@
+GESTIONALE PMI - CONDIZIONI D'USO
+
+Copyright (c) 2026 BCI PMI. Tutti i diritti riservati.
+
+Il programma si può scaricare da una pagina pubblica, ma non è open source
+e non è di pubblico dominio. Scaricandolo, installandolo o usandolo accetti
+queste condizioni.
+
+1. CHE COSA PUOI FARE
+   Puoi installare e usare il programma, per la tua attività, sui PC per cui
+   hai ricevuto un codice di attivazione da BCI PMI. Il codice vale per quel
+   PC e non si può cedere ad altri. Puoi tenere una copia del file di
+   installazione per reinstallarlo.
+
+2. CHE COSA NON PUOI FARE SENZA UN PERMESSO SCRITTO DI BCI PMI
+   - copiare il programma per altri, distribuirlo, venderlo, noleggiarlo o
+     pubblicarlo altrove;
+   - modificarlo, tradurlo o farne un altro programma;
+   - decompilarlo o ricavarne il codice sorgente;
+   - togliere o aggirare il codice di attivazione o il controllo della firma
+     degli aggiornamenti;
+   - togliere il nome dell'autore e gli avvisi sui diritti.
+   Restano i diritti che la legge ti riconosce comunque e a cui non si può
+   rinunciare per contratto.
+
+3. I TUOI DATI
+   I dati che inserisci sono tuoi e restano sul tuo PC. Sta a te tenerne una
+   copia di sicurezza.
+
+4. AGGIORNAMENTI
+   Il programma controlla se c'è una versione nuova e la scarica da questa
+   pagina. Puoi spegnere l'installazione automatica dalle Impostazioni.
+   Queste condizioni valgono anche per gli aggiornamenti.
+
+5. PROGRAMMI DI ALTRI
+   Il programma contiene librerie di altri autori, ognuna con la sua licenza.
+   I testi sono nel file LICENZE.txt, installato insieme al programma. Queste
+   condizioni non limitano i diritti che quelle licenze ti danno.
+
+6. GARANZIE E RESPONSABILITÀ
+   Il programma è fornito così com'è. Aiuta a fare i conti e a tenere i
+   documenti, ma non sostituisce il commercialista, il consulente del lavoro
+   o il tecnico: controlla i risultati prima di usarli.
+   Nei limiti consentiti dalla legge, BCI PMI non risponde di danni indiretti,
+   mancati guadagni o perdita di dati. Questa limitazione non vale per dolo o
+   colpa grave, né dove la legge non la consente.
+
+7. SE NON RISPETTI LE CONDIZIONI
+   Il permesso di usare il programma finisce. Devi disinstallarlo e cancellare
+   le copie. I tuoi dati restano tuoi.
+
+8. LEGGE
+   Vale la legge italiana. Se hai firmato un contratto con BCI PMI e dice
+   qualcosa di diverso, vale il contratto.
