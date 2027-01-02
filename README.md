@@ -2,7 +2,7 @@
 
 Gestionale per piccole e medie imprese: preventivi, commesse, fatture, magazzino, bilancio e dipendenti. Gira sul tuo PC e i dati restano lì.
 
-Qui si scarica il programma per Windows. Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
+Qui si scarica il programma per Windows. Le novità di ogni versione sono nella [sua pagina](../../releases).
 
 ## Che cosa serve
 
